@@ -6,3 +6,4 @@ Hi! My name is Iman Fatima , and I am a 1st-semester BSIT student at minhaj univ
 * **Course Code:** ITEC411
 * **Instructor:**Najam us Sahar
 * **learning goal:**  understand basic cyber securityconcepts and Github workflow
+* ** submitted for midterm assignment  no .1
